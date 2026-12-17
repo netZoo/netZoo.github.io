@@ -36,7 +36,7 @@ Keywords: Chronic obstructive pulmonary disease; Gene regulatory network inferen
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use MONSTER:
+The following [netbooks](https://netbooks.networkmedicine.org) use MONSTER:
 
 - netZooR:
 

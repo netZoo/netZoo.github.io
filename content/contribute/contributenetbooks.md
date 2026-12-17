@@ -6,18 +6,18 @@ draft: false
 
 ## Contribution guide
 
-[netbooks](http://netbooks.networkmedicine.org) is a Jupyter notebook tutorial server that hosts several uses case of the Network Zoo tools.
+[netbooks](https://netbooks.networkmedicine.org) is a Jupyter notebook tutorial server that hosts several use cases of the Network Zoo tools.
 
 
 ## Preparing the contribution
 
-Please prepare your tutorial as an Python/R [Jupyter notebook](https://jupyter.org/).
+Please prepare your tutorial as a Python/R [Jupyter notebook](https://jupyter.org/).
 
 Make sure to:
 
 - Avoid saving files on disk
 
-- Avoid making systems calls to create folders or call  other programs such as `os.system( someBashCommand )`
+- Avoid making system calls to create folders or call  other programs such as `os.system( someBashCommand )`
 
 - Include substantial documentation of the code and illustrate the use cases with biological/theoretical motivation in the introduction and main takeaway in the conclusion
 
@@ -33,11 +33,11 @@ Each new contribution should include:
 
 - Description of input data files and providing links to their original sources
 
-- Descriptipon of the results and how to interpret them.
+- Description of the results and how to interpret them.
 
 
 ## Submit the contribution
 
 Please open a new pull request at the [netbooks GitHub repo](https://github.com/netZoo/netbooks) and push the `.ipynb` file.
 
-Then, the server will fetch the new changes periodically and the tutorial will be displayed in the server.
+Once the pull request is merged and deployed to the server, the tutorial will appear for each user the next time their notebook server starts.

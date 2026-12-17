@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="generator" content="Hugo 0.61.0" />
-    <meta name="description" content="SPIDER extends the PANDA framework by incorporating DNase-Seq data to account for chromatin state for the prediction of TF binding sites. The method consists of processing DNase-Seq data to find open chromatin regions and build a “mask” matrix that is then overlaid on the TF-gene motif network to select binding sites that are available fro TF binding. This method can be applied for various biological contexts such as cell lines and tissues. Sonawane and colleagues have employed their method to model cell- type specific GRNs using DNase-Seq data from ENCODE and showed that integrating epigenetic data in SPIDER networks allows building more accurate networks.">
+    <meta name="description" content="SPIDER extends the PANDA framework by incorporating DNase-Seq data to account for chromatin state for the prediction of TF binding sites. The method consists of processing DNase-Seq data to find open chromatin regions and build a “mask” matrix that is then overlaid on the TF-gene motif network to select binding sites that are available for TF binding. This method can be applied for various biological contexts such as cell lines and tissues. Sonawane and colleagues have employed their method to model cell-type specific GRNs using DNase-Seq data from ENCODE and showed that integrating epigenetic data in SPIDER networks allows building more accurate networks.">
 
 
     <link rel="icon" href="/images/favicon.png" type="image/png">
@@ -9478,15 +9478,11 @@
         <ul>
           
               <li>
-                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> Github repo</a>
+                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> GitHub repo</a>
               </li>
           
               <li>
                   <a class="padding" href="https://netbooks.networkmedicine.org/"><i class='fas fa-fw fa-book-reader'></i> Netbooks</a>
-              </li>
-          
-              <li>
-                  <a class="padding" href="https://travis-ci.org/github/netZoo/netZooC"><i class='fas fa-fw fa-cloud'></i> Travis-ci</a>
               </li>
           
               <li>
@@ -9663,16 +9659,16 @@
 
 
 
-<div data-badge-popover="right" data-badge-type="donut" data-doi="doi.org/10.1101/2020.10.19.345827" data-hide-no-mentions="true" class="altmetric-embed"></div>
+<div data-badge-popover="right" data-badge-type="donut" data-doi="doi.org/10.1038/s41540-021-00208-3" data-hide-no-mentions="true" class="altmetric-embed"></div>
 
 </p>
 <h3 id="reference">Reference</h3>
 <p>Constructing Gene Regulatory Networks using Epigenetic Data</p>
 <p>Abhijeet Rajendra Sonawane, Dawn L. DeMeo, John Quackenbush, Kimberly Glass</p>
-<p>bioRxiv</p>
-<p><a href="https://www.biorxiv.org/content/10.1101/2020.10.19.345827v1.abstract">doi.org/10.1101/2020.10.19.345827</a></p>
+<p>npj Systems Biology and Applications</p>
+<p><a href="https://doi.org/10.1038/s41540-021-00208-3">doi.org/10.1038/s41540-021-00208-3</a></p>
 <h3 id="abstract">Abstract</h3>
-<p>The biological processes that drive cellular function can be represented by a complex network of interactions between regulators (transcription factors) and their targets (genes). A cell’s epigenetic state plays an important role in mediating these interactions, primarily by influencing chromatin accessibility. However, effectively leveraging epigenetic information when constructing regulatory networks remains a challenge. We developed SPIDER, which incorporates epigenetic information (DNase-Seq) into a message passing framework in order to estimate gene regulatory networks. We validated SPIDER’s predictions using ChlP-Seq data from ENCODE and found that SPIDER networks were more accurate than other publicly available, epigenetically informed regulatory networks as well as networks based on methods that leverage epigenetic data to predict transcription factor binding sites. SPIDER was also able to improve the detection of cell line specific regulatory interactions. Notably, SPIDER can recover ChlP-seq verified transcription factor binding events in the regulatory regions of genes that do not have a corresponding sequence motif. Constructing biologically interpretable, epigenetically informed networks using SPIDER will allow us to better understand gene regulation as well as aid in the identification of cell-specific drivers and biomarkers of cellular phenotypes.</p>
+<p>The biological processes that drive cellular function can be represented by a complex network of interactions between regulators (transcription factors) and their targets (genes). A cell’s epigenetic state plays an important role in mediating these interactions, primarily by influencing chromatin accessibility. However, effectively leveraging epigenetic information when constructing regulatory networks remains a challenge. We developed SPIDER, which incorporates epigenetic information (DNase-Seq) into a message passing framework in order to estimate gene regulatory networks. We validated SPIDER’s predictions using ChIP-Seq data from ENCODE and found that SPIDER networks were more accurate than other publicly available, epigenetically informed regulatory networks as well as networks based on methods that leverage epigenetic data to predict transcription factor binding sites. SPIDER was also able to improve the detection of cell line specific regulatory interactions. Notably, SPIDER can recover ChIP-seq verified transcription factor binding events in the regulatory regions of genes that do not have a corresponding sequence motif. Constructing biologically interpretable, epigenetically informed networks using SPIDER will allow us to better understand gene regulation as well as aid in the identification of cell-specific drivers and biomarkers of cellular phenotypes.</p>
 <h3 id="implementation">Implementation</h3>
 <p><a href="https://github.com/netZoo/netZooM">netZooM</a>, <a href="https://github.com/netZoo/netZooR">netZooR</a></p>
 

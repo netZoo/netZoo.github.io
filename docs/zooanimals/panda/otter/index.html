@@ -9478,15 +9478,11 @@
         <ul>
           
               <li>
-                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> Github repo</a>
+                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> GitHub repo</a>
               </li>
           
               <li>
                   <a class="padding" href="https://netbooks.networkmedicine.org/"><i class='fas fa-fw fa-book-reader'></i> Netbooks</a>
-              </li>
-          
-              <li>
-                  <a class="padding" href="https://travis-ci.org/github/netZoo/netZooC"><i class='fas fa-fw fa-cloud'></i> Travis-ci</a>
               </li>
           
               <li>
@@ -9676,7 +9672,7 @@
 <h3 id="abstract">Abstract</h3>
 <p>Gene regulatory network inference is instrumental to the discovery of genetic mechanisms driving diverse diseases, including cancer. Here, we present a theoretical framework for PANDA, an established method for gene regulatory network inference. PANDA is based on iterative message passing updates that resemble the gradient descent of an optimization problem, OTTER, which can be interpreted as relaxed inexact graph matching between a gene-gene co-expression and a protein-protein interaction matrix. The solutions of OTTER can be derived explicitly and inspire an alternative spectral algorithm, for which we can provide network recovery guarantees. We compare different solution approaches of OTTER to other inference methods using three biological data sets, which we make publicly available to offer a new application venue for relaxed graph matching in gene regulatory network inference. We find that using modern gradient descent methods with superior convergence properties solving OTTER outperforms state-of-the-art gene regulatory network inference methods in predicting binding of transcription factors to regulatory regions.</p>
 <h3 id="supplementary-data">Supplementary data</h3>
-<p>Several OTTER networks are available in <a href="https://grand.networkmedicine.org/cancers/">GRAND</a> database. In addition, the raw data for reconstruction and benchmarking of the networks are provided below.</p>
+<p>Several OTTER networks are available in the <a href="https://grand.networkmedicine.org/cancers/">GRAND</a> database. In addition, the raw data for reconstruction and benchmarking of the networks are provided below.</p>
 <table>
 <thead>
 <tr>
@@ -9718,11 +9714,11 @@
 </tr>
 <tr>
 <td>chipseq_postive_edges_tissue.txt</td>
-<td>Validation set. Existing edges between TFs and genes. All TFs in the first column are tested with all genes. Thus, if an edge between any TFs in the first column and any other gene is not listed, it was not measured and counts as non-existent in the validation.</td>
+<td>Validation set. Existing edges between TFs and genes. All TFs in the first column are tested with all genes. Thus, if an edge between any TFs in the first column and any other gene is not listed, it was not detected and counts as non-existent in the validation.</td>
 <td><a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/chipseq_postive_edges_breast.txt">breast</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/chipseq_postive_edges_cervix.txt">cervix</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/chipseq_postive_edges_liver.txt">liver</a></td>
 </tr>
 <tr>
-<td>otterTissue.txt</td>
+<td>otterTissue.csv</td>
 <td>Inferred gene regulatory network by optimizing OTTER with gradient descent.</td>
 <td><a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterBreast.csv">breast</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterCervix.csv">cervix</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterLiver.csv">liver</a></td>
 </tr>
@@ -9756,7 +9752,7 @@
 <h3 id="implementation">Implementation</h3>
 <p><a href="https://github.com/netZoo/netZooR">netZooR</a>, <a href="https://github.com/netZoo/netZooPy">netZooPy</a>, <a href="https://github.com/netZoo/netZooM">netZooM</a></p>
 <h3 id="netbook-tutorials">Netbook tutorials</h3>
-<p>The following <a href="http://netbooks.networkmedicine.org">netbooks</a> use OTTER:</p>
+<p>The following <a href="https://netbooks.networkmedicine.org">netbooks</a> use OTTER:</p>
 <ul>
 <li>
 <p>netZooR:</p>

@@ -1,4 +1,5 @@
 ---
+aliases: ["/zooanimals/animals/"]
 title: Zoo animals
 weight: 1
 chapter: true

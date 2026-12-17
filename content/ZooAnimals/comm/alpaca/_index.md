@@ -1,4 +1,5 @@
 ---
+aliases: ["/zooanimals/alpaca/"]
 title: "ALPACA"
 date: 2019-03-02T08:50:52-04:00
 draft: false
@@ -32,7 +33,7 @@ Complex traits and diseases like human height or cancer are often not caused by 
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use ALPACA:
+The following [netbooks](https://netbooks.networkmedicine.org) use ALPACA:
 
 - netZooR:
 

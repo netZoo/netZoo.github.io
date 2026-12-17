@@ -4,7 +4,7 @@ chapter: true
 weight: 4
 ---
 
-# Single sample networks
+# Single-sample networks
 
 ### Methods for inference of sample and patient-specific networks
 

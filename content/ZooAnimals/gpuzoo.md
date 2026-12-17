@@ -40,4 +40,4 @@ This is the data used for the benchmarks of gpuZoo.
 
 ### GitHub repository
 
-To reproduce the benchmarks, check the [github repository gpuZoo](https://github.com/QuackenbushLab/gpuzoo).
+To reproduce the benchmarks, check the [GitHub repository gpuZoo](https://github.com/QuackenbushLab/gpuzoo).

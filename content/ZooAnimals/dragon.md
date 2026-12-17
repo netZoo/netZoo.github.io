@@ -31,7 +31,7 @@ The increasing quantity of multi-omic data, such as methylomic and transcriptomi
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org/) use DRAGON:
+The following [netbooks](https://netbooks.networkmedicine.org/) use DRAGON:
 
 - netZooPy:
 

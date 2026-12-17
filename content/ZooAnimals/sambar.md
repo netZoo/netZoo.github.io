@@ -40,7 +40,7 @@ This study is an important step toward understanding mutational patterns in canc
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use SAMBAR:
+The following [netbooks](https://netbooks.networkmedicine.org) use SAMBAR:
 
 - netZooR:
 

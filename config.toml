@@ -12,7 +12,7 @@ landingPageName = "<i class='fas fa-home'></i> Home"
 home = ["HTML","RSS","JSON"]
 
 [[menu.shortcuts]] 
-name = "<i class='fab fa-fw fa-github'></i> Github repo"
+name = "<i class='fab fa-fw fa-github'></i> GitHub repo"
 identifier = "da"
 url = "https://github.com/netZoo"
 weight = 10
@@ -22,12 +22,6 @@ name = "<i class='fas fa-fw fa-book-reader'></i> Netbooks"
 identifier = "dde"
 url = "https://netbooks.networkmedicine.org/"
 weight = 11
-
-[[menu.shortcuts]]
-name = "<i class='fas fa-fw fa-cloud'></i> Travis-ci"
-identifier = "db"
-url = "https://travis-ci.org/github/netZoo/netZooC"
-weight = 12
 
 [[menu.shortcuts]]
 name = "<i class='fas fa-fw fa-cloud'></i> ZooKeeper"
