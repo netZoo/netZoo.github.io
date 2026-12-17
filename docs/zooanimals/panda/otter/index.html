@@ -9698,7 +9698,7 @@
 </tr>
 <tr>
 <td>motif_prior_matrix_tissue_otter.txt</td>
-<td>Initial gene regulatory network W0, which was constructed based on TF binding motifs in the human reference genome. Row names: TF names in order of file expressed_tf_names_tissue.txt Column names: Gene names in order of file expressed_genes_tissue.txt</td>
+<td>Initial gene regulatory network W0, which was constructed based on TF binding motifs in the human reference genome. The file has no row or column names and stores W0 transposed: rows are genes, in the order of file expressed_genes_tissue.txt, and columns are TFs, in the order of file expressed_tf_names_tissue.txt. Transpose it before use: otter() in netZooR and netZooPy takes W0 with TFs as rows.</td>
 <td><a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/motif_prior_matrix_breast_otter.txt">breast</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/motif_prior_matrix_cervix.txt">cervix</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/motif_prior_matrix_liver_otter.txt">liver</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/motif_prior_matrix_liver_TCGA_and_GTEx.txt">liver_tcga_gtex</a></td>
 </tr>
 <tr>
@@ -9708,7 +9708,7 @@
 </tr>
 <tr>
 <td>tcga_tissue_TPM_otter.txt</td>
-<td>Gene expression data. Columns refer two samples (i.e. people) and rows to genes. The gene names are defined in expressed_genes_tissue.txt. This data is used to compute the correlation matrix C.</td>
+<td>Gene expression data. Columns refer to samples (i.e. people) and rows to genes. The gene names are defined in expressed_genes_tissue.txt. This data is used to compute the correlation matrix C.</td>
 <td><a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/tcga_breast_TPM_otter.txt">breast</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/tcga_cervix_TPM_otter.txt">cervix</a>, <a href="https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/tcga_liver_TPM_otter.txt">tcga_liver</a></td>
 </tr>
 <tr>
