@@ -41,7 +41,7 @@ A collection of tutorials is hosted on [Netbooks](https://netbooks.networkmedici
 
 - To ask questions or to provide feedback or ideas, please use our community channel for [discussions](https://github.com/netZoo/netZooR/discussions).
 
-- Methods are available as a web interface through [netZooCloud](https://netzoocloud.networkmedicine.org/).
+- Methods are available as a web interface through [netZooCloud&nbsp;{{< pill >}}beta{{< /pill >}}](https://netzoocloud.networkmedicine.org/).
 
 ### Packages
 
