@@ -1,0 +1,6 @@
+{{- /* Small rounded label, styled like a Bootstrap rounded-pill badge in the theme's green.
+       Usage: text&nbsp;{{< pill >}}beta{{< /pill >}}
+       The theme renders content links as inline-block, which lets a line break in right after a link,
+       so to keep a pill next to a link, put it inside the link text:
+       [netZooCloud&nbsp;{{< pill >}}beta{{< /pill >}}](https://netzoocloud.networkmedicine.org/) */ -}}
+<span class="pill" style="display:inline;padding:.35em .65em;font-size:.75em;font-weight:700;line-height:1;color:#fff;background-color:#3f6d2c;border-radius:50rem;white-space:nowrap;vertical-align:baseline;">{{ .Inner }}</span>{{- /* no trailing newline, so punctuation can follow directly */ -}}
