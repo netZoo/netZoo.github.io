@@ -37,18 +37,18 @@ The following [netbooks](https://netbooks.networkmedicine.org) use CONDOR:
 
 - netZooR:
 
-	- Exploring eQTL tissue regulation with CONDOR
+	- [Exploring eQTL tissue regulation with CONDOR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/condor-netbook.ipynb)
 
-	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+	- [Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb)
 
-	- Using CONDOR for community detection in bipartite graphs
+	- [Using CONDOR for community detection in bipartite graphs](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/CONDOR.ipynb)
 
-	- Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR
+	- [Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationwithTBdataset.ipynb)
 
-	- Using netZooR to find associations between colon cancer and obesity
+	- [Using netZooR to find associations between colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb)
 
 - netZooPy:
 
-	- Benchmarking motif networks for the reconstruction of kidney cancer regulatory network
+	- [Benchmarking motif networks for the reconstruction of kidney cancer regulatory network](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/continuous_motif_priors_KRCC.ipynb)
 
-	- CONDOR usage example
+	- [CONDOR usage example](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/condor_tutorial.ipynb)

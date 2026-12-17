@@ -48,4 +48,4 @@ The following [netbooks](https://netbooks.networkmedicine.org) use gpuZoo:
 
 - netZooPy:
 
-	- Running Panda and Lioness using the Graphical Processing Unit (GPU)
+	- [Running Panda and Lioness using the Graphical Processing Unit (GPU)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/gpuPanda_tutorial.ipynb)

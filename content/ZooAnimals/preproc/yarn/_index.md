@@ -46,4 +46,4 @@ The following [netbooks](https://netbooks.networkmedicine.org) use YARN:
 
 - netZooR:
 
-	- YARN: Robust Multi-Tissue RNA-Seq Preprocessing and Normalization
+	- [YARN: Robust Multi-Tissue RNA-Seq Preprocessing and Normalization](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/yarn.ipynb)

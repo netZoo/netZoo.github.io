@@ -35,4 +35,4 @@ The following [netbooks](https://netbooks.networkmedicine.org) use BONOBO:
 
 - netZooPy:
 
-	- Estimating single-sample co-expression networks for yeast genetic screens using BONOBO
+	- [Estimating single-sample co-expression networks for yeast genetic screens using BONOBO](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/bonobo_netbook.ipynb)

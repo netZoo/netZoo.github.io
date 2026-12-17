@@ -58,4 +58,4 @@ The following [netbooks](https://netbooks.networkmedicine.org) use OTTER:
 
 - netZooR:
 
-	- Inferring Gene Regulatory Networks from GTEx Gene Expression Data in R with OTTER
+	- [Inferring Gene Regulatory Networks from GTEx Gene Expression Data in R with OTTER](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/TutorialOTTER.ipynb)

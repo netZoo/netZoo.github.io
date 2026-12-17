@@ -37,6 +37,6 @@ The following [netbooks](https://netbooks.networkmedicine.org) use EGRET:
 
 - netZooR:
 
-	- Constructing genotype-specific gene regulatory networks with EGRET
+	- [Constructing genotype-specific gene regulatory networks with EGRET](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/EGRET_toy_example.ipynb)
 
-	- Analysis of EGRET networks derived from 119 individuals in three cell types (LCLs, iPSCs and CMs)
+	- [Analysis of EGRET networks derived from 119 individuals in three cell types (LCLs, iPSCs and CMs)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/egret_banovich_netbook.ipynb)

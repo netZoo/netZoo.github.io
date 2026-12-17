@@ -35,13 +35,13 @@ The following [netbooks](https://netbooks.networkmedicine.org/) use DRAGON:
 
 - netZooPy:
 
-	- Investigating potential regulatory relationships between TFs in breast cancer using DRAGON
+	- [Investigating potential regulatory relationships between TFs in breast cancer using DRAGON](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/netZoo_dragon_on_TFs_netbook.ipynb)
 
-	- Multiomic CCLE analysis using the Network Zoo
+	- [Multiomic CCLE analysis using the Network Zoo](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/ccle_analysis.ipynb)
 
-	- Building a DRAGON miRNA gene regulatory network using CCLE data
+	- [Building a DRAGON miRNA gene regulatory network using CCLE data](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/dragon_mirna.ipynb)
 
-	- DRAGON: Determining Regulatory Associations using Graphical models on multi-Omic Networks
+	- [DRAGON: Determining Regulatory Associations using Graphical models on multi-Omic Networks](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/dragon_tutorial.ipynb)
 
 
 

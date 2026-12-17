@@ -34,4 +34,4 @@ The following [netbooks](https://netbooks.networkmedicine.org) use TIGER:
 
 - netZooR:
 
-	- TIGER: Transcription Inference using Gene Expression and Regulatory data
+	- [TIGER: Transcription Inference using Gene Expression and Regulatory data](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/TIGER.ipynb)

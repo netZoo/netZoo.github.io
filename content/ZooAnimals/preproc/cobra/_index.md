@@ -40,8 +40,8 @@ The following [netbooks](https://netbooks.networkmedicine.org) use COBRA:
 
 - netZooR:
 
-	- Decomposing gene co-expression networks with COBRA
+	- [Decomposing gene co-expression networks with COBRA](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/COBRA.ipynb)
 
 - netZooPy:
 
-	- Decomposing gene co-expression networks with COBRA (Python version)
+	- [Decomposing gene co-expression networks with COBRA (Python version)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/cobra.ipynb)

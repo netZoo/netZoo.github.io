@@ -38,20 +38,20 @@ The following [netbooks](https://netbooks.networkmedicine.org) use LIONESS:
 
 - netZooR:
 
-	- Building PANDA and LIONESS Regulatory Networks from GTEx Gene Expression Data in R
+	- [Building PANDA and LIONESS Regulatory Networks from GTEx Gene Expression Data in R](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationinGTExData.ipynb)
 
-	- Comparing LIONESS Regulatory Networks using limma
+	- [Comparing LIONESS Regulatory Networks using limma](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/lioness_limma_tutorial_server.ipynb)
 
-	- Differential gene targeting of pancreatic cancer subtypes
+	- [Differential gene targeting of pancreatic cancer subtypes](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/lioness_tcga_targeting_netbook.ipynb)
 
-	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+	- [Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb)
 
-	- Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR
+	- [Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationwithTBdataset.ipynb)
 
-	- Using netZooR to find associations between colon cancer and obesity
+	- [Using netZooR to find associations between colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb)
 
 - netZooPy:
 
-	- Building single-sample regulatory networks using LIONESS and netZooPy
+	- [Building single-sample regulatory networks using LIONESS and netZooPy](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/Building_single-sample_regulatory_networks_using_LIONESS_and_netZooPy.ipynb)
 
-	- Running Panda and Lioness using the Graphical Processing Unit (GPU)
+	- [Running Panda and Lioness using the Graphical Processing Unit (GPU)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/gpuPanda_tutorial.ipynb)
