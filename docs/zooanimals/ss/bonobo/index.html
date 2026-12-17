@@ -9478,15 +9478,11 @@
         <ul>
           
               <li>
-                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> Github repo</a>
+                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> GitHub repo</a>
               </li>
           
               <li>
                   <a class="padding" href="https://netbooks.networkmedicine.org/"><i class='fas fa-fw fa-book-reader'></i> Netbooks</a>
-              </li>
-          
-              <li>
-                  <a class="padding" href="https://travis-ci.org/github/netZoo/netZooC"><i class='fas fa-fw fa-cloud'></i> Travis-ci</a>
               </li>
           
               <li>
@@ -9628,6 +9624,7 @@
         <li><a href="#reference">Reference</a></li>
         <li><a href="#abstract">Abstract</a></li>
         <li><a href="#implementation">Implementation</a></li>
+        <li><a href="#netbook-tutorials">Netbook tutorials</a></li>
       </ul>
     </li>
   </ul>
@@ -9674,6 +9671,16 @@
 <p>Gene regulatory networks (GRNs) are effective tools for inferring complex interactions between molecules that regulate biological processes and hence can provide insights into drivers of biological systems. Inferring coexpression networks is a critical element of GRN inference, as the correlation between expression patterns may indicate that genes are coregulated by common factors. However, methods that estimate coexpression networks generally derive an aggregate network representing the mean regulatory properties of the population and so fail to fully capture population heterogeneity. BONOBO (Bayesian Optimized Networks Obtained By assimilating Omics data) is a scalable Bayesian model for deriving individual sample-specific coexpression matrices that recognizes variations in molecular interactions across individuals. For each sample, BONOBO assumes a Gaussian distribution on the log-transformed centered gene expression and a conjugate prior distribution on the sample-specific coexpression matrix constructed from all other samples in the data. Combining the sample-specific gene coexpression with the prior distribution, BONOBO yields a closed-form solution for the posterior distribution of the sample-specific coexpression matrices, thus allowing the analysis of large datasets. We demonstrate BONOBO's utility in several contexts, including analyzing gene regulation in yeast transcription factor knockout studies, the prognostic significance of miRNA-mRNA interaction in human breast cancer subtypes, and sex differences in gene regulation within human thyroid tissue. We find that BONOBO outperforms other methods that have been used for sample-specific coexpression network inference and provides insight into individual differences in the drivers of biological processes.</p>
 <h3 id="implementation">Implementation</h3>
 <p><a href="https://github.com/netZoo/netZooPy">netZooPy</a></p>
+<h3 id="netbook-tutorials">Netbook tutorials</h3>
+<p>The following <a href="https://netbooks.networkmedicine.org">netbooks</a> use BONOBO:</p>
+<ul>
+<li>
+<p>netZooPy:</p>
+<ul>
+<li><a href="https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/bonobo_netbook.ipynb">Estimating single-sample co-expression networks for yeast genetic screens using BONOBO</a></li>
+</ul>
+</li>
+</ul>
 
 
 <footer class="footline">

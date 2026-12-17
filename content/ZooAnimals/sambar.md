@@ -40,8 +40,14 @@ This study is an important step toward understanding mutational patterns in canc
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use SAMBAR:
+The following [netbooks](https://netbooks.networkmedicine.org) use SAMBAR:
 
 - netZooR:
 
-    - Gene regulatory network analysis in Glioblastoma
+    - [Gene regulatory network analysis in Glioblastoma](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/gbm_pd1.ipynb)
+
+    - [SAMBAR: Subtyping Agglomerated Mutations By Annotation Relations](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/SAMBAR.ipynb)
+
+- netZooPy:
+
+	- [Identifying mutation networks using SAMBAR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/sambar_tutorial.ipynb)

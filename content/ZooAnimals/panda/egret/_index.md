@@ -1,9 +1,10 @@
 ---
+aliases: ["/zooanimals/egret/"]
 title: "EGRET"
 date: 2018-08-02T08:50:52-04:00
 draft: false
 hidden: false
-description: EGRET incorporates genetic variants as a fourth data type in the PANDA message-passing framework, enabling the estimation of genotype-specific GRNs. Genetic variants can alter transcription factor binding by affecting the composition of motif sites on the DNA. Not every genetic variant has such an affect; EGRET incorporates only genetic variants which have (1) been shown to be associated with gene expression (expression quantitative trait loci, or eQTL), and (2) are predicted to affect transcription factor binding based on a tool called QBiC (Martin et al. 2019). This information is used in combination with TFBM predictions as input to the PANDA message-passing framework. The resulting EGRET network is a genotype-specific bipartite GRN that is similar to a PANDA network but incorporates the information contained by individual genetic variation.
+description: EGRET incorporates genetic variants as a fourth data type in the PANDA message-passing framework, enabling the estimation of genotype-specific GRNs. Genetic variants can alter transcription factor binding by affecting the composition of motif sites on the DNA. Not every genetic variant has such an effect; EGRET incorporates only genetic variants which (1) have been shown to be associated with gene expression (expression quantitative trait loci, or eQTL), and (2) are predicted to affect transcription factor binding based on a tool called QBiC (Martin et al. 2019). This information is used in combination with TFBM predictions as input to the PANDA message-passing framework. The resulting EGRET network is a genotype-specific bipartite GRN that is similar to a PANDA network but incorporates the information contained by individual genetic variation.
 ---
 
 {{< rawhtml >}}
@@ -29,3 +30,13 @@ Understanding how each person's unique genotype influences their individual patt
 ### Implementation
 
 [netZooR](https://github.com/netZoo/netZooR)
+
+### Netbook tutorials
+
+The following [netbooks](https://netbooks.networkmedicine.org) use EGRET:
+
+- netZooR:
+
+	- [Constructing genotype-specific gene regulatory networks with EGRET](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/EGRET_toy_example.ipynb)
+
+	- [Analysis of EGRET networks derived from 119 individuals in three cell types (LCLs, iPSCs and CMs)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/egret_banovich_netbook.ipynb)

@@ -40,4 +40,12 @@ This is the data used for the benchmarks of gpuZoo.
 
 ### GitHub repository
 
-To reproduce the benchmarks, check the [github repository gpuZoo](https://github.com/QuackenbushLab/gpuzoo).
+To reproduce the benchmarks, check the [GitHub repository gpuZoo](https://github.com/QuackenbushLab/gpuzoo).
+
+### Netbook tutorials
+
+The following [netbooks](https://netbooks.networkmedicine.org) use gpuZoo:
+
+- netZooPy:
+
+	- [Running Panda and Lioness using the Graphical Processing Unit (GPU)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/gpuPanda_tutorial.ipynb)

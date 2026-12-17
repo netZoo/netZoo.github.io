@@ -1,4 +1,5 @@
 --- 
+aliases: ["/papers/pandacondor/"]
 title: "List" 
 date: 2019-07-02T08:50:52-04:00 
 draft: false 
@@ -13,7 +14,7 @@ https://academic.oup.com/bib/article-abstract/19/4/575/2888441.
  
 >Biomarker development in the precision medicine era: lung cancer as a case study. AJ Vargas and CC Harris. 
  
-https://idp.nature.com/authorize/casa?redirect_uri=https://www.nature.com/articles/nrc.2016.56.pdf%3Forigin%3Dppub&casa_token=HLEJOmMbcEYAAAAA:iB71mDAuA_eDTgYqzPI4K-CWrYviZQr-xKCIBCgV1j6LJQm9M3ahV0zRnv0K0iakt1crPVyc6w5G7zgGkA. 
+https://www.nature.com/articles/nrc.2016.56. 
  
 >Understanding tissue-specific gene regulation. AR Sonawane and J Platig and M Fagny and CY Chen…. 
  
@@ -81,9 +82,9 @@ https://err.ersjournals.com/content/27/147/170110.short.
  
 >Regulatory network changes between cell lines and their tissues of origin. CM Lopes-Ramos and JN Paulson…. 
  
-https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4111-x?TRILIBIS_EMULATOR_UA=ulvhbdkubeqb. 
+https://bmcgenomics.biomedcentral.com/articles/10.1186/s12864-017-4111-x. 
  
->How difficult is inference of mammalian causal gene regulatory networks?. D Djordjevic and A Yang and A Zadoorian…. 
+>How difficult is inference of mammalian causal gene regulatory networks? D Djordjevic and A Yang and A Zadoorian…. 
  
 https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111661. 
  
@@ -93,11 +94,11 @@ https://www.sciencedirect.com/science/article/pii/S1874939919302500.
  
 >Differential connectivity of gene regulatory networks distinguishes corticosteroid response in asthma. W Qiu and F Guo and K Glass and GC Yuan…. 
  
-https://www.sciencedirect.com/science/article/pii/S0091674917311090?casa_token=Ed_eA56pv-MAAAAA:SswHF85bwFE9PfKO_2uJCy4oj2mlAe12JiT91twr4_HUwSIOSQmSwRLqpiHxP1EPxPBvvJC1XWE. 
+https://www.sciencedirect.com/science/article/pii/S0091674917311090. 
  
 >Molecular networks in Network Medicine: Development and applications. EK Silverman and HHHW Schmidt…. 
  
-https://onlinelibrary.wiley.com/doi/abs/10.1002/wsbm.1489?casa_token=BjWonCuPIaoAAAAA:sHdgpe64KZoMwAyZ4hhww4Vi7t-3aW7DEZboKzzqQjvMDA71sYyu2UXbsBy4KZmLltke61v7g9k7UKll. 
+https://onlinelibrary.wiley.com/doi/abs/10.1002/wsbm.1489. 
  
 >An imprinted non-coding genomic cluster at 14q32 defines clinically relevant molecular subtypes in osteosarcoma across multiple independent datasets. KE Hill and AD Kelly and ML Kuijjer and W Barry and A Rattani…. 
  
@@ -145,7 +146,7 @@ https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5400636/.
  
 >(Differential) co-expression analysis of gene expression: a survey of best practices. HA Chowdhury and DK Bhattacharyya…. 
  
-https://ieeexplore.ieee.org/abstract/document/8613814/?casa_token=Nd6TQBG9R14AAAAA:p6sMFti1jkok09MvGjlGt4yEgiBXbkg6RUoXEV5TMvrU7U9RJOhLvycUjoMRmqR94IW61Ph3yA. 
+https://ieeexplore.ieee.org/abstract/document/8613814/. 
  
 >Genetics of COPD. EK Silverman. 
  
@@ -185,7 +186,7 @@ https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1008734.
  
 >Bayesian shrinkage estimation of high dimensional causal mediation effects in omics studies. Y Song and X Zhou and M Zhang and W Zhao and Y Liu…. 
  
-https://onlinelibrary.wiley.com/doi/abs/10.1111/biom.13189?casa_token=I3qhqynAirsAAAAA:BZPi5sJLi9U4wua13nEO3NpUwYzSBcLKVN8QNRXpaVbps7Hz520R_SYVmywz-OrAAdBb56hfbFe8eVNR. 
+https://doi.org/10.1111/biom.13189. 
  
 >LPRP: a gene–gene interaction network construction algorithm and its application in breast cancer data analysis. L Su and X Meng and Q Ma and T Bai and G Liu. 
  
@@ -193,15 +194,15 @@ https://link.springer.com/article/10.1007/s12539-016-0185-4.
  
 >Construction of transcriptional regulatory network of Alzheimer's disease based on PANDA algorithm. J Ding and W Kong and X Mou and S Wang. 
  
-https://idp.springer.com/authorize/casa?redirect_uri=https://link.springer.com/article/10.1007/s12539-018-0297-0&casa_token=2LVwtmj64lgAAAAA:_26dPRGR-LNdYCMCO3rOVdZLFQoSVgwkcoOtVojcHp5cE-BgZBYX-SFMb5Vtk67qy-gUfx_UcrB74oFrkg. 
+https://link.springer.com/article/10.1007/s12539-018-0297-0. 
  
->1 Yeast as a Model for Systems Biology Studies on Complex Diseases. JI Castrillo and SG Oliver. 
+>Yeast as a Model for Systems Biology Studies on Complex Diseases. JI Castrillo and SG Oliver. 
  
 https://link.springer.com/chapter/10.1007/978-3-642-45218-5_1. 
  
 >High performance computing of gene regulatory networks using a message-passing model. K Glass and J Quackenbush…. 
  
-https://ieeexplore.ieee.org/abstract/document/7322475/?casa_token=YYuC163eIYsAAAAA:T_DwLfZ2YR1oNzcLLArC1tF0eIl6yZEWV3PQWh1sjR0OoTc7PUUTGf9szYcqZoKNVR9UMPyauA. 
+https://ieeexplore.ieee.org/abstract/document/7322475/. 
  
 >Insights into respiratory disease through bioinformatics. B Hurgobin and E de Jong and A Bosco. 
  
@@ -213,7 +214,7 @@ https://academic.oup.com/bib/article-abstract/21/5/1641/5581645.
  
 >Proceedings of the fourth international molecular pathological epidemiology (MPE) meeting. PT Campbell and CB Ambrosone and R Nishihara…. 
  
-https://idp.springer.com/authorize/casa?redirect_uri=https://link.springer.com/content/pdf/10.1007/s10552-019-01177-z.pdf&casa_token=CAwHUUfdf10AAAAA:BQ90KIiDnqtnsIQkLRecaNhp094M0qYA8eFo8za_cDNjr4Tahfneh106ftbB42npy708bkaxXG3_H1UCAA. 
+https://link.springer.com/article/10.1007/s10552-019-01177-z. 
  
 >Prior knowledge driven joint NMF algorithm for ceRNA co-module identification. J Deng and W Kong and S Wang and X Mou…. 
  
@@ -259,7 +260,7 @@ https://www.biorxiv.org/content/10.1101/082065v1.abstract.
  
 https://link.springer.com/chapter/10.1007/978-3-662-47178-4_22. 
  
->Understanding the Molecular Mechanisms of Asthma through Transcriptomics.. HW Park and ST Weiss. 
+>Understanding the Molecular Mechanisms of Asthma through Transcriptomics. HW Park and ST Weiss. 
  
 https://synapse.koreamed.org/upload/SynapseData/PDFData/0166AAIR/aair-12-399.pdf. 
  
@@ -271,21 +272,17 @@ https://books.google.com/books?hl=en&lr=&id=UQOHDwAAQBAJ&oi=fnd&pg=PA177&ots=UUf
  
 https://www.biorxiv.org/content/10.1101/2020.06.05.135798v1.abstract. 
  
->Immune network dysregulation precedes clinical diagnosis of asthma. C Yi-Shin and T Benjamin and C Schott…. 
- 
-https://search.proquest.com/openview/80337824a4e7f19faa75c858f8eefe8f/1?pq-origsite=gscholar&cbl=2041939. 
- 
 >Constructing Gene Regulatory Networks using Epigenetic Data. AR Sonawane and DL DeMeo and J Quackenbush and K Glass. 
  
 https://www.biorxiv.org/content/10.1101/2020.10.19.345827v1.abstract. 
  
 >Data-driven Gene Regulatory Network Inference based on Classification Algorithms. S Peignier and P Schmitt and F Calevro. 
  
-https://ieeexplore.ieee.org/abstract/document/8995194/?casa_token=JRsA2ylOJIUAAAAA:EZ9yzGPZiGvKGgb4mv1GppBi6Ec9hCubaxHQC563oCSpoPvf0Rp8_S_8pbrietMan4yEEkktNQ. 
+https://ieeexplore.ieee.org/abstract/document/8995194/. 
  
 >Identification of key tissue-specific, biological processes by integrating enhancer information in maize gene regulatory networks. M Fagny and ML Kuijjer and M Stam and J Joets and O Turc…. 
  
-https://www.frontiersin.org/articles/10.3389/fgene.2020.606285/full?&utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Genetics&id=606285. 
+https://www.frontiersin.org/articles/10.3389/fgene.2020.606285/full. 
  
 >Single-cell analysis of human trophoblast stem cell specification reveals activation of fetal cytotrophoblast expression programs including coronavirus associated host …. E Tietze and AR Barbosa and V Euclydes and HJ Cho and YK Lee…. 
  
@@ -321,7 +318,7 @@ https://search.proquest.com/openview/65bf52176573ce4fc8a6253f562eb784/1?pq-origs
  
 >Data will Drive the Healthcare Revolution. J Quackenbush. 
  
-https://ieeexplore.ieee.org/abstract/document/9059311/?casa_token=Eg55D71Dw34AAAAA:WKcpiaxp7fDoBiQ8kanVWcT8yC9DRVv8NQPy74PwbeifrIpkGTZ05L9LVkHCwJfaH4HIRq1MZQ. 
+https://ieeexplore.ieee.org/abstract/document/9059311/. 
  
 >PUMA: PANDA Using MicroRNA Associations. ML Kuijjer and M Fagny and A Marin and J Quackenbush…. 
  
@@ -411,10 +408,6 @@ https://digital-library.theiet.org/content/journals/10.1049/iet-syb.2017.0013.
  
 https://www.biorxiv.org/content/10.1101/2021.01.18.427134v1.abstract. 
  
->Supplementary Material: Gene Regulatory Network Inference as Relaxed Graph Matching. D Weighill and MB Guebila and C Lopes-Ramos and K Glass…. 
- 
-https://www.biorxiv.org/content/biorxiv/early/2020/06/24/2020.06.23.167999.1/DC1/embed/media-1.pdf?download=true. 
- 
 ### LIONESS 
  
 >Personalized characterization of diseases using sample-specific networks. X Liu and Y Wang and H Ji and K Aihara and L Chen. 
@@ -463,7 +456,7 @@ https://academic.oup.com/bioinformatics/article-abstract/33/14/2232/3066290.
  
 >Network science in clinical trials: A patient-centered approach. VSK Manem and R Salgado and P Aftimos and C Sotiriou…. 
  
-https://www.sciencedirect.com/science/article/pii/S1044579X17302365?casa_token=S27YljkWrp0AAAAA:it46HH_GEDJ-A5vlt1UOt496xEbHKBxsbnD9wPU1CIOEaQYyQ-q4K6eBhopRFL_TmY3ac8LopIY. 
+https://www.sciencedirect.com/science/article/pii/S1044579X17302365. 
  
 >An omnidirectional visualization model of personalized gene regulatory networks. C Chen and L Jiang and G Fu and M Wang and Y Wang…. 
  
@@ -515,7 +508,7 @@ https://academic.oup.com/nar/advance-article-abstract/doi/10.1093/nar/gkaa1272/6
  
 >Data will Drive the Healthcare Revolution. J Quackenbush. 
  
-https://ieeexplore.ieee.org/abstract/document/9059311/?casa_token=kln6jz-eYvgAAAAA:Pf--7FFMoQaL7NZnoYAv1a5uEtxFvJ9dfWfACJU7fFr4rV6ExVOldNVF5t_hnX6R6HZNYnWQ9Q. 
+https://ieeexplore.ieee.org/abstract/document/9059311/. 
  
 >Gene targeting in disease networks. D Weighill and MB Guebila and K Glass and J Platig…. 
  
@@ -593,7 +586,7 @@ https://www.nature.com/articles/s41540-018-0052-5.
  
 >Network science in clinical trials: A patient-centered approach. VSK Manem and R Salgado and P Aftimos and C Sotiriou…. 
  
-https://www.sciencedirect.com/science/article/pii/S1044579X17302365?casa_token=zTpQigOJt9wAAAAA:482oQbDNtrk2Z76aGGd01U0DXywzxxEmT3H41xDqWJlaFW9m4kizryzRkdQsXso7YvBR5EnpqUA. 
+https://www.sciencedirect.com/science/article/pii/S1044579X17302365. 
  
 >A guide to conquer the biological network era using graph theory. M Koutrouli and E Karatzas and D Paez-Espino…. 
  
@@ -609,7 +602,7 @@ https://www.nature.com/articles/s41416-019-0614-3.
  
 >Proceedings of the fourth international molecular pathological epidemiology (MPE) meeting. PT Campbell and CB Ambrosone and R Nishihara…. 
  
-https://idp.springer.com/authorize/casa?redirect_uri=https://link.springer.com/content/pdf/10.1007/s10552-019-01177-z.pdf&casa_token=qQhvk_CP2CcAAAAA:EkHZZO8k2Yj-uvQswjxsMILJxC_nqFzQZo_5yGh0MVVmrHYycNeLRm2D584MuaUzY1Pg5o5ejfmGYMdayg. 
+https://link.springer.com/article/10.1007/s10552-019-01177-z. 
  
 >Complex network approach for the structural optimization of global crude oil trade system. G Dong and T Qing and R Du and C Wang and R Li and M Wang…. 
  
@@ -651,10 +644,6 @@ https://indigo.uic.edu/articles/thesis/Computational_Investigation_of_Endothelia
  
 https://serval.unil.ch/notice/serval:BIB_F83443750AF0. 
  
->Bipartite Network Community Detection: Algorithms and Applications. PGP Cabrera. 
- 
-https://search.proquest.com/openview/c720b4780cfb57057d75bb421eda3967/1?pq-origsite=gscholar&cbl=18750&diss=y. 
- 
 >Bipartite Network Community Detection: Algorithms and Applications. PG Pesántez Cabrera. 
  
 https://research.wsulibs.wsu.edu/xmlui/handle/2376/16377. 
@@ -681,7 +670,7 @@ https://www.diva-portal.org/smash/record.jsf?pid=diva2:1279914.
  
 >Eigenvector-based identification of bipartite subgraphs. D Paul and D Stevanović. 
  
-https://www.sciencedirect.com/science/article/pii/S0166218X19302021?casa_token=HN7OEgMy72wAAAAA:XP2zrH3qdBBjZKWQz32eo-TiXyy_twvMVPWNC3la0taNO1g-mXYSoucFqc_UPSnV16SIgCq2Fbc. 
+https://www.sciencedirect.com/science/article/pii/S0166218X19302021. 
  
 ### ALPACA 
  
@@ -699,7 +688,7 @@ https://onlinelibrary.wiley.com/doi/abs/10.1111/resp.13401.
  
 >Identification of key tissue-specific, biological processes by integrating enhancer information in maize gene regulatory networks. M Fagny and ML Kuijjer and M Stam and J Joets and O Turc…. 
  
-https://www.frontiersin.org/articles/10.3389/fgene.2020.606285/full?&utm_source=Email_to_authors_&utm_medium=Email&utm_content=T1_11.5e1_author&utm_campaign=Email_publication&field=&journalName=Frontiers_in_Genetics&id=606285. 
+https://www.frontiersin.org/articles/10.3389/fgene.2020.606285/full. 
  
 >Generating ensembles of gene regulatory networks to assess robustness of disease modules. JT Lim and C Chen and AD Grant and M Padi. 
  
@@ -749,7 +738,7 @@ https://onlinelibrary.wiley.com/doi/abs/10.1111/resp.13401.
  
 >Genetic modulation of neurocognitive development in cancer patients throughout the lifespan: a systematic review. C Sleurs and A Madoe and L Lagae and S Jacobs and S Deprez…. 
  
-https://idp.springer.com/authorize/casa?redirect_uri=https://link.springer.com/article/10.1007/s11065-019-09399-3&casa_token=0B7m0jy4ywEAAAAA:Q-PLYFa8nXE7nI2Lt9gHmSCW4tyN5DFTdyMKVIbGIsRXgDBWPw1x7mVfGOmElizpjgYVKVyR8zOIIHMpzA. 
+https://link.springer.com/article/10.1007/s11065-019-09399-3. 
  
 >Novel Roles for the Terminal RNA Uridylyltransferases ZCCHC6 and ZCCHC11 in Development and Disease. DS Pearson. 
  

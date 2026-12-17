@@ -36,14 +36,16 @@ Keywords: Chronic obstructive pulmonary disease; Gene regulatory network inferen
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use MONSTER:
+The following [netbooks](https://netbooks.networkmedicine.org) use MONSTER:
 
 - netZooR:
 
-	- Estimating state transition in yeast cell cycle using MONSTER
+	- [Estimating state transition in yeast cell cycle using MONSTER](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/MONSTER.ipynb)
 
-	- Finding drug candidates to reverse Lung Adenocarcinoma (LUAD)-induced gene regulation disruption using TCGA
+	- [Finding drug candidates to reverse Lung Adenocarcinoma (LUAD)-induced gene regulation disruption using TCGA](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/Finding_drugs_for_LUAD.ipynb)
 
-	- Multiomic CCLE analysis using the Network Zoo (part of netZooPy examples but written in R)
+	- [Multiomic CCLE analysis using the Network Zoo](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/ccle_analysis.ipynb) (part of netZooPy examples but written in R)
+
+	- [Targeting transition drivers in KIRC](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/alpaca_analysis.ipynb) (part of netZooPy examples but written in R)
 
 

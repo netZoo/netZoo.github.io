@@ -28,3 +28,11 @@ Gene regulatory networks (GRNs) are effective tools for inferring complex intera
 ### Implementation
 
 [netZooPy](https://github.com/netZoo/netZooPy)
+
+### Netbook tutorials
+
+The following [netbooks](https://netbooks.networkmedicine.org) use BONOBO:
+
+- netZooPy:
+
+	- [Estimating single-sample co-expression networks for yeast genetic screens using BONOBO](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/bonobo_netbook.ipynb)

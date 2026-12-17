@@ -165,12 +165,11 @@
   </url>
   
   <url>
-    <loc>https://netZoo.github.io/gsoc25/</loc>
-    <priority>0</priority>
+    <loc>https://netZoo.github.io/categories/</loc>
   </url>
   
   <url>
-    <loc>https://netZoo.github.io/categories/</loc>
+    <loc>https://netZoo.github.io/gsoc25/</loc>
   </url>
   
   <url>

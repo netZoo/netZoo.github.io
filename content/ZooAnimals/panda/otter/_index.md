@@ -1,4 +1,5 @@
 ---
+aliases: ["/zooanimals/otter/"]
 title: "OTTER"
 date: 2018-11-02T08:50:52-04:00
 draft: false
@@ -29,7 +30,7 @@ Gene regulatory network inference is instrumental to the discovery of genetic me
 
 ### Supplementary data
 
-Several OTTER networks are available in [GRAND](https://grand.networkmedicine.org/cancers/) database. In addition, the raw data for reconstruction and benchmarking of the networks are provided below.
+Several OTTER networks are available in the [GRAND](https://grand.networkmedicine.org/cancers/) database. In addition, the raw data for reconstruction and benchmarking of the networks are provided below.
 
 | File name                 | Description | Link |
 |---------------------------|-------------|-------|
@@ -39,8 +40,8 @@ Several OTTER networks are available in [GRAND](https://grand.networkmedicine.or
 | PPI_matrix_tissue.txt | Protein-protein interaction matrix P. The node names are provided in the file expressed_tf_names_tissue.txt | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/PPI_matrix_breast.txt), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/PPI_matrix_cervix.txt), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/PPI_matrix_liver.txt), [liver_tcga_gtex](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/PPI_matrix_liver_TCGA_and_GTEx.txt) |
 | tcga_tissue_TPM_otter.txt | Gene expression data. Columns refer to samples (i.e. people) and rows to genes. The gene names are defined in expressed_genes_tissue.txt. This data is used to compute the correlation matrix C. | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/tcga_breast_TPM_otter.txt), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/tcga_cervix_TPM_otter.txt), [tcga_liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/tcga_liver_TPM_otter.txt)|
 | corTissue.csv | Correlation matrix C. Rows and columns refer to genes with names defined in expressed_genes_tissue.txt |[breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/corBreast.csv), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/corCervix.csv), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/corLiver.csv) |
-| chipseq_postive_edges_tissue.txt | Validation set. Existing edges between TFs and genes. All TFs in the first column are tested with all genes. Thus, if an edge between any TFs in the first column and any other gene is not listed, it was not measured and counts as non-existent in the validation. | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/chipseq_postive_edges_breast.txt), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/chipseq_postive_edges_cervix.txt), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/chipseq_postive_edges_liver.txt) |
-| otterTissue.txt | Inferred gene regulatory network by optimizing OTTER with gradient descent. | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterBreast.csv), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterCervix.csv), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterLiver.csv) |
+| chipseq_postive_edges_tissue.txt | Validation set. Existing edges between TFs and genes. All TFs in the first column are tested with all genes. Thus, if an edge between any TFs in the first column and any other gene is not listed, it was not detected and counts as non-existent in the validation. | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS1_Breast/chipseq_postive_edges_breast.txt), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS2_Cervix/chipseq_postive_edges_cervix.txt), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/DataS3_Liver/chipseq_postive_edges_liver.txt) |
+| otterTissue.csv | Inferred gene regulatory network by optimizing OTTER with gradient descent. | [breast](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterBreast.csv), [cervix](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterCervix.csv), [liver](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterLiver.csv) |
 | otterLiverTCGA.csv | Inferred gene regulatory network by optimizing OTTER with gradient descent. Liver cancer tissue. For comparison with the normal tissue network (otterLiverGTEX.csv), it has the same set of nodes. |  [liver_tcga](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterLiverTCGA.csv) |
 | otterLiverGTEX.csv | Inferred gene regulatory network by optimizing OTTER with gradient descent. Normal liver tissue. For comparison with the liver cancer tissue network (otterLiverTCGA.csv), it has the same set of nodes. |  [liver_gtex](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/otterLiverGTEX.csv) |
 | Supplementary_Figures.zip | Result figures of GO term enrichment analysis comparing TCGA and GTEx OTTER networks | [Supplementary figures](https://netzoo.s3.us-east-2.amazonaws.com/supData/otter/Supplementary_Figures.zip)
@@ -53,8 +54,8 @@ Several OTTER networks are available in [GRAND](https://grand.networkmedicine.or
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use OTTER:
+The following [netbooks](https://netbooks.networkmedicine.org) use OTTER:
 
 - netZooR:
 
-	- Inferring Gene Regulatory Networks from GTEx Gene Expression Data in R with OTTER
+	- [Inferring Gene Regulatory Networks from GTEx Gene Expression Data in R with OTTER](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/TutorialOTTER.ipynb)

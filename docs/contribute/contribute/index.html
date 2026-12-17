@@ -9478,15 +9478,11 @@
         <ul>
           
               <li>
-                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> Github repo</a>
+                  <a class="padding" href="https://github.com/netZoo"><i class='fab fa-fw fa-github'></i> GitHub repo</a>
               </li>
           
               <li>
                   <a class="padding" href="https://netbooks.networkmedicine.org/"><i class='fas fa-fw fa-book-reader'></i> Netbooks</a>
-              </li>
-          
-              <li>
-                  <a class="padding" href="https://travis-ci.org/github/netZoo/netZooC"><i class='fas fa-fw fa-cloud'></i> Travis-ci</a>
               </li>
           
               <li>
@@ -9650,33 +9646,33 @@
 
 <h2 id="contribution-guide">Contribution guide</h2>
 <p>The netZoo is an open-source software suite of network biology methods in R, Python, MATLAB, and C. Contributions to the netZoo can be in the form of 1) bug fixing, 2) performance
-improvment, and 3) new functions.</p>
+improvement, and 3) new functions.</p>
 <p>Each language repository has a master and a devel branch. The master branch contains the stable code of the netZoo, and the devel branch contains the code with the new features
 that gets periodically merged into the master branch. New contributions of type 1) and 2) have to go through automatic tests before being integrated into the package. Contributions of
 type 3) have to be submitted with unit tests and tutorials to explain how the new function works.</p>
 <h3 id="preparing-the-contribution">Preparing the contribution</h3>
-<p>If you are new to GitHub, check our <a href="http://netbooks.networkmedicine.org/">Git tutorial</a> to learn about  basic commands. Then, to increase the chances of including a contribution to netZoo, please follow the instructions for the contribution model below.</p>
+<p>If you are new to GitHub, check our <a href="https://netbooks.networkmedicine.org/">Git tutorial</a> to learn about  basic commands. Then, to increase the chances of including a contribution to netZoo, please follow the instructions for the contribution model below.</p>
 <h4 id="new-functions">New functions</h4>
-<p>New functions have to include a header that will server as documentation. Headers include a general description, description of inputs, ouputs, any notes, the authors list, the date, and
+<p>New functions have to include a header that will serve as documentation. Headers include a general description, description of inputs, outputs, any notes, the authors list, the date, and
 a reference to the publication. Please follow this <a href="https://github.com/netZoo/netZooM/blob/master/netZooM/panda/panda_run.m">example</a>.</p>
-<p>To add a unit test, please include all the edge cases and the expected behavior of the function and ground truth dataset to test against. The tests should run ideally on several small examples to test several edge cases in a limited
+<p>To add a unit test, please include all the edge cases and the expected behavior of the function and a ground truth dataset to test against. The tests should run ideally on several small examples to test several edge cases in a limited
 runtime. If a function is submitted in more than one language or if the function is a new implementation of a function that already exists in another language, there should be only one ground truth
-dataset across platform. This will ensure that the behavior of the function is the same across platforms. For example, if you're contirbuting a MATLAB implementation of PANDA, and there is an R implementation
+dataset across platforms. This will ensure that the behavior of the function is the same across platforms. For example, if you're contributing a MATLAB implementation of PANDA, and there is an R implementation
 of PANDA, you should use the ground truth from netZooR for your test. Please check the <a href="https://github.com/netZoo/netZooPy/tree/master/tests">tests</a> folder of each repo for examples.</p>
 
 <div class="notices tip" ><p>Please update your repo and make sure the tests pass locally before creating a PR. In R, please refer to the netZooR <a href="https://github.com/netZoo/netZooR#contribution-and-development">contribution guide</a>.
-In Python, please run <code>pytest</code> in the root of netZooPy. In Matlab, you can run the tests in the <a href="https://github.com/netZoo/netZooM/tree/master/tests">tests</a> folder manually.</p>
+In Python, please run <code>pytest</code> in the root of netZooPy. In MATLAB, you can run the tests in the <a href="https://github.com/netZoo/netZooM/tree/master/tests">tests</a> folder manually.</p>
 </div>
 
 <h4 id="bug-fixes">Bug fixes</h4>
-<p>To fix a bug in a function, please create a new pull request with a description of the fix, and a new ground truth dataset if this relevant for the unit test.</p>
+<p>To fix a bug in a function, please create a new pull request with a description of the fix, and a new ground truth dataset if this is relevant for the unit test.</p>
 <h4 id="performance-improvement">Performance improvement</h4>
 <p>To improve the speed/memory usage of a function, please create a new pull request with a description of the addition and its impact on memory/speed.</p>
 <h3 id="pull-requests-to-netzoo">Pull requests to netZoo</h3>
 <p>The contribution model follows the standard fork-branch model on the devel branch. Contributions are submitted as pull requests (PRs).</p>
 <ol>
 <li>
-<p>fork the netZoo repo to your github</p>
+<p>fork the netZoo repo to your GitHub</p>
 </li>
 <li>
 <p>clone the forked repo to your computer</p>
@@ -9709,11 +9705,11 @@ In Python, please run <code>pytest</code> in the root of netZooPy. In Matlab, yo
 <p><code>git commit -m 'commit message'</code></p>
 </li>
 <li>
-<p>push your PR</p>
+<p>push your branch</p>
 <p><code>git push origin new-feature</code></p>
 </li>
 <li>
-<p>go the netZoo website <a href="https://github.com/netZoo/netZoo">https://github.com/netZoo/netZoo</a>{R, Py, M, C}</p>
+<p>go to the package's repository on GitHub: <a href="https://github.com/netZoo/netZooR">netZooR</a>, <a href="https://github.com/netZoo/netZooPy">netZooPy</a>, <a href="https://github.com/netZoo/netZooM">netZooM</a>, or <a href="https://github.com/netZoo/netZooC">netZooC</a></p>
 </li>
 <li>
 <p>create a pull request through the pop-up</p>
@@ -9725,19 +9721,19 @@ In Python, please run <code>pytest</code> in the root of netZooPy. In Matlab, yo
 <p>the PR will go through automatic tests and it will be accepted by the moderators if it passes the tests</p>
 </li>
 <li>
-<p>If more than one commit are made in the same PR, then it is strongly recommended to &lsquo;squash&rsquo; them into a single commit</p>
+<p>If more than one commit is made in the same PR, then it is strongly recommended to &lsquo;squash&rsquo; them into a single commit</p>
 </li>
 <li>
-<p>if the PR does not pass the test, further changes need to be made (step 8-10)</p>
+<p>if the PR does not pass the test, further changes need to be made (steps 8-10)</p>
 </li>
 <li>
-<p>once the PR integrated in the devel branch, you can delete new-feature, switch back to devel branch and update it with the new branch through</p>
+<p>once the PR is integrated in the devel branch, you can delete new-feature, switch back to devel branch and update it with the new branch through</p>
 <p><code>git checkout devel</code></p>
 <p><code>git fetch upstream</code></p>
 <p><code>git merge upstream/devel</code></p>
 </li>
 <li>
-<p>you can do the same for the master branch to update it .</p>
+<p>you can do the same for the master branch to update it.</p>
 </li>
 </ol>
 

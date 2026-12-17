@@ -17,7 +17,7 @@
       <pubDate>Tue, 02 Jul 2019 08:50:52 -0400</pubDate>
       
       <guid>https://netZoo.github.io/contribute/contribute/</guid>
-      <description>Contribution guide The netZoo is an open-source software suite of network biology methods in R, Python, MATLAB, and C. Contributions to the netZoo can be in the form of 1) bug fixing, 2) performance improvment, and 3) new functions.
+      <description>Contribution guide The netZoo is an open-source software suite of network biology methods in R, Python, MATLAB, and C. Contributions to the netZoo can be in the form of 1) bug fixing, 2) performance improvement, and 3) new functions.
 Each language repository has a master and a devel branch. The master branch contains the stable code of the netZoo, and the devel branch contains the code with the new features that gets periodically merged into the master branch.</description>
     </item>
     
@@ -27,11 +27,11 @@ Each language repository has a master and a devel branch. The master branch cont
       <pubDate>Tue, 02 Jul 2019 08:50:52 -0400</pubDate>
       
       <guid>https://netZoo.github.io/contribute/contributenetbooks/</guid>
-      <description>Contribution guide netbooks is a Jupyter notebook tutorial server that hosts several uses case of the Network Zoo tools.
-Preparing the contribution Please prepare your tutorial as an Python/R Jupyter notebook.
+      <description>Contribution guide netbooks is a Jupyter notebook tutorial server that hosts several use cases of the Network Zoo tools.
+Preparing the contribution Please prepare your tutorial as a Python/R Jupyter notebook.
 Make sure to:
   Avoid saving files on disk
-  Avoid making systems calls to create folders or call other programs such as os.system( someBashCommand )
+  Avoid making system calls to create folders or call other programs such as os.system( someBashCommand )
   Include substantial documentation of the code and illustrate the use cases with biological/theoretical motivation in the introduction and main takeaway in the conclusion</description>
     </item>
     
@@ -43,7 +43,7 @@ Make sure to:
       <guid>https://netZoo.github.io/contribute/install/</guid>
       <description>Installation guide To install netZoo{Py, M, C}, all you have to do is git clone https://github.com/netZoo/netZoo{Py,M,C}.git then to get the latest changes in your repository you need to git pull origin master.
 You can work on the devel branch by git checkout devel. To update the devel branch type git pull origin devel.
-In Python, an additional step is required to install netZooPy through pip3 install -e . in the either the root of devel or master branch and after each change to the source code.</description>
+In Python, an additional step is required to install netZooPy through pip3 install -e . in either the root of devel or master branch and after each change to the source code.</description>
     </item>
     
     <item>
@@ -71,7 +71,7 @@ netZooC:
       <description>Publications PANDA  Gene co-expression analysis for functional classification and gene–disease predictions. S Van Dam and U Vosa and A van der Graaf….
  https://academic.oup.com/bib/article-abstract/19/4/575/2888441.
  Biomarker development in the precision medicine era: lung cancer as a case study. AJ Vargas and CC Harris.
- https://idp.nature.com/authorize/casa?redirect_uri=https://www.nature.com/articles/nrc.2016.56.pdf%3Forigin%3Dppub&amp;amp;casa_token=HLEJOmMbcEYAAAAA:iB71mDAuA_eDTgYqzPI4K-CWrYviZQr-xKCIBCgV1j6LJQm9M3ahV0zRnv0K0iakt1crPVyc6w5G7zgGkA.
+ https://www.nature.com/articles/nrc.2016.56.
  Understanding tissue-specific gene regulation. AR Sonawane and J Platig and M Fagny and CY Chen….
  https://www.sciencedirect.com/science/article/pii/S2211124717314183.
  DIABLO: an integrative approach for identifying key molecular drivers from multi-omics assays.</description>
@@ -84,12 +84,11 @@ netZooC:
       
       <guid>https://netZoo.github.io/contribute/issues/</guid>
       <description>Issues If you need help or if you have any question about netZoo, please check discussions.
-If you would like to report a bug in the netZoo, please open an issue in the issues tab of the corresponding netZoo{R,Py,M,C} github.
-Tutorials Check the tutorials in the github repo for a basic application of the network tools.
+If you would like to report a bug in the netZoo, please open an issue in the issues tab of the corresponding netZoo{R,Py,M,C} GitHub repository.
+Tutorials Check the tutorials in the GitHub repo for a basic application of the network tools.
 netZooPy: Jupyter Notebook Tutorials.
-netZooM: LiveScript Tutorials.
-netZooR: R markdown Tutorials.
-Abbreviations The Network Zoo ecosystem tools are abbreviated as follows:</description>
+netZooM: MATLAB Live Script Tutorials.
+netZooR: R Markdown Tutorials.</description>
     </item>
     
     <item>
@@ -184,13 +183,13 @@ Abstract Transcriptional regulation plays a crucial role in determining cell fat
     </item>
     
     <item>
-      <title></title>
+      <title>GSoC 2025</title>
       <link>https://netZoo.github.io/gsoc25/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       
       <guid>https://netZoo.github.io/gsoc25/</guid>
-      <description>Clicking this willopenthe sidebar.Sidebar Closed Your Library Harvard logo
-Ideas List, Google Summer of Code 2025  Ideas List, Google Summer of Code 2025  FAQ  What is the netZoo project? Who should apply to be a contributor? Who is gonna mentor the project? How have we chosen these projects?   Ideas  Idea #1: Standardization of interfaces, inputs and outputs Idea #2: Unit tests Idea #3: Migrate GRAND database to secure and updated technology stacks.</description>
+      <description>Google Summer of Code 2025 is over. This ideas page is kept for reference.
+ Ideas List, Google Summer of Code 2025  Ideas List, Google Summer of Code 2025  FAQ  What is the netZoo project? Who should apply to be a contributor? Who is gonna mentor the project? How have we chosen these projects?   Ideas  Idea #1: Standardization of interfaces, inputs and outputs Idea #2: Unit tests Idea #3: Migrate GRAND database to secure and updated technology stacks.</description>
     </item>
     
   </channel>

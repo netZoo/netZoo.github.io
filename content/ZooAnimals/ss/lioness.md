@@ -1,9 +1,10 @@
 ---
+aliases: ["/zooanimals/lioness/"]
 title: "LIONESS"
 date: 2019-06-02T08:50:52-04:00
 draft: false
 description: "LIONESS is a flexible method for single-sample network integration. The machinery behind LIONESS is a leave-one-out approach. To construct a single-sample network for sample 
-, a first network is estimated on the full dataset and a second network is estimated on the dataset with sample 
+i, a first network is estimated on the full dataset and a second network is estimated on the dataset with sample i 
  withheld. The single-sample network is then estimated based on the difference between these two networks. Any method that can be used to estimate a network can be used with LIONESS to estimate single-sample networks. Two common use cases are the use of LIONESS to generate single-sample GRNs based on PANDA and the use of LIONESS to generate single-sample Pearson correlation networks."
 ---
 
@@ -33,14 +34,24 @@ Biological systems are driven by intricate interactions among molecules. Many me
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use LIONESS:
+The following [netbooks](https://netbooks.networkmedicine.org) use LIONESS:
 
 - netZooR:
 
-	- Building PANDA and LIONESS Regulatory Networks from GTEx Gene Expression Data in R
+	- [Building PANDA and LIONESS Regulatory Networks from GTEx Gene Expression Data in R](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationinGTExData.ipynb)
 
-	- Comparing LIONESS Regulatory Networks using limma
+	- [Comparing LIONESS Regulatory Networks using limma](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/lioness_limma_tutorial_server.ipynb)
 
-	- Differential gene targeting of pancreatic cancer subtypes
+	- [Differential gene targeting of pancreatic cancer subtypes](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/lioness_tcga_targeting_netbook.ipynb)
 
-	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+	- [Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb)
+
+	- [Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationwithTBdataset.ipynb)
+
+	- [Using netZooR to find associations between colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb)
+
+- netZooPy:
+
+	- [Building single-sample regulatory networks using LIONESS and netZooPy](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/Building_single-sample_regulatory_networks_using_LIONESS_and_netZooPy.ipynb)
+
+	- [Running Panda and Lioness using the Graphical Processing Unit (GPU)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/gpuPanda_tutorial.ipynb)

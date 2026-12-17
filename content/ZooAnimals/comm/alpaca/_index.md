@@ -1,4 +1,5 @@
 ---
+aliases: ["/zooanimals/alpaca/"]
 title: "ALPACA"
 date: 2019-03-02T08:50:52-04:00
 draft: false
@@ -32,10 +33,16 @@ Complex traits and diseases like human height or cancer are often not caused by 
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use ALPACA:
+The following [netbooks](https://netbooks.networkmedicine.org) use ALPACA:
 
 - netZooR:
 
-    - Gene regulatory network analysis in Glioblastoma
+    - [Gene regulatory network analysis in Glioblastoma](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/gbm_pd1.ipynb)
 
-	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+	- [Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb)
+
+	- [Detecting differential modules using ALPACA](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ALPACA.ipynb)
+
+	- [Using netZooR to find associations between colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb)
+
+	- [Targeting transition drivers in KIRC](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/alpaca_analysis.ipynb) (part of netZooPy examples but written in R)

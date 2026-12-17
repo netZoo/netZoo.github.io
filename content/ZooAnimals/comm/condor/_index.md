@@ -1,9 +1,10 @@
 ---
+aliases: ["/zooanimals/condor/"]
 title: "CONDOR"
 date: 2019-05-02T08:50:52-04:00
 draft: false
 hidden: false
-description: "CONDOR is a tool for community detection in bipartite networks. Many community detection methods for unipartite networks are based on the concept of maximizing a modularity metric that compares the weight of edges within communities to the weight of edges between communities, prioritizing community assignments with higher values of the former relative to the latter. CONDOR extends this concept to bipartite networks by optimizing a bipartite version of modularity defined by Barber (2007). To enable bipartite community detection on large networks such gene regulatory networks, CONDOR uses a fast unipartite modularity maximization method on one of the two unipartite projections of the bipartite network. In Platig et al. (2016), CONDOR is applied to bipartite networks of single nucleotide polymorphisms (SNPs) and gene expression, where a network edge from a SNP node to a gene node is indicative of an association between the SNP and the gene expression level, commonly known as an expression quantitative trait locus (eQTL). Communities detected with CONDOR contained local hub nodes (core SNPs) enriched for association with disease, suggesting that functional eQTL relationships are encoded at the community level."
+description: "CONDOR is a tool for community detection in bipartite networks. Many community detection methods for unipartite networks are based on the concept of maximizing a modularity metric that compares the weight of edges within communities to the weight of edges between communities, prioritizing community assignments with higher values of the former relative to the latter. CONDOR extends this concept to bipartite networks by optimizing a bipartite version of modularity defined by Barber (2007). To enable bipartite community detection on large networks such as gene regulatory networks, CONDOR uses a fast unipartite modularity maximization method on one of the two unipartite projections of the bipartite network. In Platig et al. (2016), CONDOR is applied to bipartite networks of single nucleotide polymorphisms (SNPs) and gene expression, where a network edge from a SNP node to a gene node is indicative of an association between the SNP and the gene expression level, commonly known as an expression quantitative trait locus (eQTL). Communities detected with CONDOR contained local hub nodes (core SNPs) enriched for association with disease, suggesting that functional eQTL relationships are encoded at the community level."
 ---
 
 {{< rawhtml >}}
@@ -32,14 +33,22 @@ Genome Wide Association Studies (GWAS) and expression quantitative trait locus (
 
 ### Netbook tutorials
 
-The following [netbooks](http://netbooks.networkmedicine.org) use CONDOR:
+The following [netbooks](https://netbooks.networkmedicine.org) use CONDOR:
 
 - netZooR:
 
-	- Exploring eQTL tissue regulation with CONDOR
+	- [Exploring eQTL tissue regulation with CONDOR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/condor-netbook.ipynb)
 
-	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+	- [Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb)
+
+	- [Using CONDOR for community detection in bipartite graphs](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/CONDOR.ipynb)
+
+	- [Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/ApplicationwithTBdataset.ipynb)
+
+	- [Using netZooR to find associations between colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb)
 
 - netZooPy:
 
-	- Benchmarking motif networks for the reconstruction of kidney cancer regulatory network
+	- [Benchmarking motif networks for the reconstruction of kidney cancer regulatory network](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/continuous_motif_priors_KRCC.ipynb)
+
+	- [CONDOR usage example](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooPy/condor_tutorial.ipynb)
