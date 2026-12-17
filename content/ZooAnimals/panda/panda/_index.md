@@ -50,10 +50,24 @@ The following [netbooks](https://netbooks.networkmedicine.org) use PANDA:
 
 	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
 
+	- Comparing state-specific PANDA networks using pandaR
+
+	- Estimating state transition in yeast cell cycle using MONSTER
+
+	- Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR
+
+	- Using netZooR to find associations between colon cancer and obesity
+
 - netZooPy:
 
 	- Controlling the variance of PANDA networks
 
 	- Benchmarking motif networks for the reconstruction of kidney cancer regulatory network
+
+	- Up and running with PANDA and netZooPy
+
+	- Building single-sample regulatory networks using LIONESS and netZooPy
+
+	- Running Panda and Lioness using the Graphical Processing Unit (GPU)
 
 

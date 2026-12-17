@@ -28,6 +28,10 @@ Transcriptional regulation plays a crucial role in determining cell fate and dis
 
 [netZooR](https://github.com/netZoo/netZooR)
 
+### Netbook tutorials
 
+The following [netbooks](https://netbooks.networkmedicine.org) use TIGER:
 
+- netZooR:
 
+	- TIGER: Transcription Inference using Gene Expression and Regulatory data

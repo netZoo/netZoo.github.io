@@ -40,3 +40,9 @@ The following [netbooks](https://netbooks.networkmedicine.org) use ALPACA:
     - Gene regulatory network analysis in Glioblastoma
 
 	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+
+	- Detecting differential modules using ALPACA
+
+	- Using netZooR to find associations between colon cancer and obesity
+
+	- Targeting transition drivers in KIRC (part of netZooPy examples but written in R)

@@ -41,6 +41,14 @@ The following [netbooks](https://netbooks.networkmedicine.org) use CONDOR:
 
 	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
 
+	- Using CONDOR for community detection in bipartite graphs
+
+	- Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR
+
+	- Using netZooR to find associations between colon cancer and obesity
+
 - netZooPy:
 
 	- Benchmarking motif networks for the reconstruction of kidney cancer regulatory network
+
+	- CONDOR usage example

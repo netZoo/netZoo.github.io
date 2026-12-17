@@ -30,3 +30,13 @@ Understanding how each person's unique genotype influences their individual patt
 ### Implementation
 
 [netZooR](https://github.com/netZoo/netZooR)
+
+### Netbook tutorials
+
+The following [netbooks](https://netbooks.networkmedicine.org) use EGRET:
+
+- netZooR:
+
+	- Constructing genotype-specific gene regulatory networks with EGRET
+
+	- Analysis of EGRET networks derived from 119 individuals in three cell types (LCLs, iPSCs and CMs)

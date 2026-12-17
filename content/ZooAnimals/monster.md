@@ -46,4 +46,6 @@ The following [netbooks](https://netbooks.networkmedicine.org) use MONSTER:
 
 	- Multiomic CCLE analysis using the Network Zoo (part of netZooPy examples but written in R)
 
+	- Targeting transition drivers in KIRC (part of netZooPy examples but written in R)
+
 

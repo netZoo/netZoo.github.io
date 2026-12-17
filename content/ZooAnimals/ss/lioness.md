@@ -45,3 +45,13 @@ The following [netbooks](https://netbooks.networkmedicine.org) use LIONESS:
 	- Differential gene targeting of pancreatic cancer subtypes
 
 	- Building and analyzing enhancer-driven TF-gene regulatory networks PANDA and LIONESS
+
+	- Uncovering gene regulation in Mycobacterium Tuberculosis using netZooR
+
+	- Using netZooR to find associations between colon cancer and obesity
+
+- netZooPy:
+
+	- Building single-sample regulatory networks using LIONESS and netZooPy
+
+	- Running Panda and Lioness using the Graphical Processing Unit (GPU)

@@ -39,3 +39,11 @@ An R package instantiating YARN is available at http://bioconductor.org/packages
 ### Implementation
 
 [netZooR](https://github.com/netZoo/netZooR)
+
+### Netbook tutorials
+
+The following [netbooks](https://netbooks.networkmedicine.org) use YARN:
+
+- netZooR:
+
+	- YARN: Robust Multi-Tissue RNA-Seq Preprocessing and Normalization

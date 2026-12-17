@@ -34,6 +34,14 @@ Availability and Implementation: COBRA is available under the GPL3 open source l
 
 [netZooR](https://github.com/netZoo/netZooR), [netZooPy](https://github.com/netZoo/netZooPy)
 
+### Netbook tutorials
 
+The following [netbooks](https://netbooks.networkmedicine.org) use COBRA:
 
+- netZooR:
 
+	- Decomposing gene co-expression networks with COBRA
+
+- netZooPy:
+
+	- Decomposing gene co-expression networks with COBRA (Python version)

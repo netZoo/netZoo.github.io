@@ -45,3 +45,9 @@ The following [netbooks](https://netbooks.networkmedicine.org) use SAMBAR:
 - netZooR:
 
     - Gene regulatory network analysis in Glioblastoma
+
+    - SAMBAR: Subtyping Agglomerated Mutations By Annotation Relations
+
+- netZooPy:
+
+	- Identifying mutation networks using SAMBAR

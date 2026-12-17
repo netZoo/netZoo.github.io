@@ -39,5 +39,9 @@ The following [netbooks](https://netbooks.networkmedicine.org/) use DRAGON:
 
 	- Multiomic CCLE analysis using the Network Zoo
 
+	- Building a DRAGON miRNA gene regulatory network using CCLE data
+
+	- DRAGON: Determining Regulatory Associations using Graphical models on multi-Omic Networks
+
 
 
