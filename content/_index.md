@@ -62,23 +62,33 @@ C: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {{% button href="https://github.com
 {{% expand "2023: CONDOR community assignments may change with igraph 0.10 (netZooPy 0.9.16)" %}}
 netZooPy 0.9.9 to 0.9.15 required python-igraph < 0.10, because newer versions of igraph change the community assignments in CONDOR.
 netZooPy 0.9.16 (September 2023) lifted this constraint, as recommended by the igraph developers, so CONDOR results obtained with netZooPy >= 0.9.16 and igraph >= 0.10 may differ from those of earlier versions. See the [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html).
+
+Commits: netZooPy [729ed91](https://github.com/netZoo/netZooPy/commit/729ed912484efdf1b6d419f9d8410e46edb229c4) and [9754317](https://github.com/netZoo/netZooPy/commit/97543178387ee611845e3aff6abc18b773da767d) set the igraph < 0.10 pin in 0.9.9, and [9f8d8bf](https://github.com/netZoo/netZooPy/commit/9f8d8bfe906bf31240a0555f627e1b6848f2093b) removed it in 0.9.16.
 {{% /expand %}}
 
-{{% expand "2022: LIONESS bug fixed in netZooPy 0.9.0" %}}
-In netZooPy versions before 0.9.0, PANDA and PUMA updated their motif prior in place when they ran on the CPU (the default). As a result, LIONESS started each single-sample network from the final PANDA or PUMA network instead of the motif prior.
-netZooPy 0.9.0 (February 2022) [fixed this](https://github.com/netZoo/netZooPy/pull/218), and netZooPy LIONESS results are now consistent with netZooR. If you computed LIONESS networks with an earlier version of netZooPy, we recommend recomputing them. See the [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html).
+{{% expand "2022: LIONESS bug fixed in netZooPy 0.8.2" %}}
+In netZooPy 0.8.1 and earlier, PANDA and PUMA updated their motif prior in place when they ran on the CPU (the default). As a result, LIONESS started each single-sample network from the final PANDA or PUMA network instead of the motif prior.
+netZooPy 0.8.2 (February 2022) [fixed this](https://github.com/netZoo/netZooPy/pull/218), and netZooPy LIONESS results are now consistent with netZooR. If you computed LIONESS networks with netZooPy 0.8.1 or earlier, we recommend recomputing them.
+PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip install netZooPy` installed the affected 0.8.1 until then; `pip show netZooPy` shows which version you have.
+The [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html) lists this fix under 0.9.0, which has the same PANDA, PUMA and LIONESS code as 0.8.2.
+
+Commit: netZooPy [81ee8c3](https://github.com/netZoo/netZooPy/commit/81ee8c3d67207bdedb75837235aab05b71a0cb49).
 {{% /expand %}}
 
 {{% expand "2020: CONDOR community assignments changed with python-igraph (netZooPy 0.7.2)" %}}
 Following the update of python-igraph package from 0.7.1.post6 to newer versions, the assignment of communities in condor as implemented in netZooPy [has changed](https://github.com/netZoo/netZooPy/issues/82).
 netZooPy >= 0.7.2 imports newer versions of python-igraph > 0.7.1.post6, therefore the results of condor in netZooPy < 0.7.2 and netZooPy >= 0.7.2 could be different.
+
+Commits: netZooPy [066c0e9](https://github.com/netZoo/netZooPy/commit/066c0e93d0f81fe8ade404b8cd4446eb9dbc41d7) unpinned python-igraph from 0.7.1.post6, and [e27d2c0](https://github.com/netZoo/netZooPy/commit/e27d2c0c76fe42ae9ea3d415a113a8bbde641e6e) updated the CONDOR test results.
 {{% /expand %}}
 
-{{% expand "2019–2020: New default data processing in PANDA (netZooR 0.6.1, netZooPy 0.5.1, netZooM 0.4.1)" %}}
-Starting from netZooM 0.4.1, netZooPy 0.5.1, and netZooR 0.6.1 (which includes pandaR 1.19.4), the default data processing step in PANDA has changed. Data processing was modified in
+{{% expand "2019–2020: New default data processing in PANDA (netZooR 0.6.1, netZooPy 0.6.1, netZooM 0.4.1)" %}}
+Starting from netZooM 0.4.1, netZooPy 0.6.1, and netZooR 0.6.1 (which includes pandaR 1.19.4), the default data processing step in PANDA has changed. Data processing was modified in
 all platforms to give the same output as PANDA in netZooC, which adds rows of zeros if a gene/TF is missing in at least one prior (expression, motif, ppi). The previous behavior
 can be accessed through the 'legacy' option in the variable mode. The option 'intersection' of the variable mode removes missing TFs/genes if they are absent from at least one
 prior.
+
+Commits: netZooM [bf879d9](https://github.com/netZoo/netZooM/commit/bf879d9cdeabd7a7abed062cbd4028637abd8609), netZooPy [5088e73](https://github.com/netZoo/netZooPy/commit/5088e731cb2a27bdc7b0b613fa0ac9d7841d6795), netZooR [2d1555a](https://github.com/netZoo/netZooR/commit/2d1555acff5f5c2add738dfdc630821a204adeb7) (the `panda.py()` and `lioness.py()` wrappers), and pandaR [07036af](https://github.com/jnpaulson/pandaR/commit/07036af4c65ced2814211adcfedf596aa99efd52) (`panda()` in R, pandaR 1.19.4).
 {{% /expand %}}
 
 ### Live status
