@@ -59,6 +59,11 @@ C: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {{% button href="https://github.com
 
 ### Changelog
 
+{{% expand "2023: CONDOR community assignments may change with igraph 0.10 (netZooPy 0.9.16)" %}}
+netZooPy 0.9.9 to 0.9.15 required python-igraph < 0.10, because newer versions of igraph change the community assignments in CONDOR.
+netZooPy 0.9.16 (September 2023) lifted this constraint, as recommended by the igraph developers, so CONDOR results obtained with netZooPy >= 0.9.16 and igraph >= 0.10 may differ from those of earlier versions. See the [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html).
+{{% /expand %}}
+
 {{% expand "2022: LIONESS bug fixed in netZooPy 0.9.0" %}}
 In netZooPy versions before 0.9.0, PANDA and PUMA updated their motif prior in place when they ran on the CPU (the default). As a result, LIONESS started each single-sample network from the final PANDA or PUMA network instead of the motif prior.
 netZooPy 0.9.0 (February 2022) [fixed this](https://github.com/netZoo/netZooPy/pull/218), and netZooPy LIONESS results are now consistent with netZooR. If you computed LIONESS networks with an earlier version of netZooPy, we recommend recomputing them. See the [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html).
