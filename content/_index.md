@@ -57,7 +57,7 @@ MATLAB: &nbsp; {{% button href="https://github.com/netZoo/netZooM" icon="fab fa-
 
 C: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {{% button href="https://github.com/netZoo/netZooC" icon="fab fa-github" %}}netZooC{{% /button %}}
 
-### Changelog
+### Changes that may affect results
 
 {{% expand "2023: CONDOR community assignments may change with igraph 0.10 (netZooPy 0.9.16)" %}}
 netZooPy 0.9.9 to 0.9.15 required python-igraph < 0.10, because newer versions of igraph change the community assignments in CONDOR.
