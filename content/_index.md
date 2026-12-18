@@ -59,11 +59,39 @@ C: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; {{% button href="https://github.com
 
 ### Changes that may affect results
 
+{{% expand "2024: BONOBO p-values fixed in netZooPy 0.10.5" %}}
+In netZooPy 0.10.0 to 0.10.4, BONOBO multiplied the standard deviations of two genes, instead of their variances, when it computed the variance of their sample-specific coexpression. The coexpression networks were correct, but their p-values (`save_pvals=True`) were wrong, and so were the networks sparsified with them (`sparsify=True`).
+netZooPy 0.10.5 (June 2024) [fixed this](https://github.com/netZoo/netZooPy/pull/349). If you computed BONOBO p-values or sparsified networks with an earlier version, we recommend recomputing them.
+No PyPI release had this bug: `pip install netZooPy` installed 0.8.1, which predates BONOBO, until 0.10.8 (November 2024).
+
+Commit: netZooPy [37feedf](https://github.com/netZoo/netZooPy/commit/37feedf07d11d71f4073b3afeab57469d241f410).
+{{% /expand %}}
+
 {{% expand "2023: CONDOR community assignments may change with igraph 0.10 (netZooPy 0.9.16)" %}}
 netZooPy 0.9.9 to 0.9.15 required python-igraph < 0.10, because newer versions of igraph change the community assignments in CONDOR.
 netZooPy 0.9.16 (September 2023) lifted this constraint, as recommended by the igraph developers, so CONDOR results obtained with netZooPy >= 0.9.16 and igraph >= 0.10 may differ from those of earlier versions. See the [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html).
 
 Commits: netZooPy [729ed91](https://github.com/netZoo/netZooPy/commit/729ed912484efdf1b6d419f9d8410e46edb229c4) and [9754317](https://github.com/netZoo/netZooPy/commit/97543178387ee611845e3aff6abc18b773da767d) set the igraph < 0.10 pin in 0.9.9, and [9f8d8bf](https://github.com/netZoo/netZooPy/commit/9f8d8bfe906bf31240a0555f627e1b6848f2093b) removed it in 0.9.16.
+{{% /expand %}}
+
+{{% expand "2022: PANDA bug in intersection and legacy modes fixed in netZooPy 0.9.11" %}}
+When the expression data, motif prior and PPI network do not have the same genes and TFs, PANDA leaves out the genes and TFs that some of them lack if `modeProcess` is 'intersection', or 'legacy' with remove_missing=False.
+In netZooPy 0.9.10 and earlier, the data of the genes and TFs left out were not discarded but written over those of the first gene and the first TF of the network. The edges of this gene and this TF were therefore wrong, and the other edges slightly off. LIONESS networks computed in these modes are affected too. The default mode, 'union', was not affected.
+
+netZooPy 0.9.11 (November 2022) fixed this. Until 0.9.15 (May 2023), these modes could stop with an error instead.
+PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip install netZooPy` installed the affected 0.8.1 until then.
+
+netZooR's `pandaPy()` and `lionessPy()` run a copy of the older netZooPy code and still have this bug (netZooR 1.8.1). With them, use modeProcess = "union", or inputs that already have the same genes and TFs.
+
+Commits: netZooPy [9b942a3](https://github.com/netZoo/netZooPy/commit/9b942a3e837b5e14b35f8b5d2d175ecfc10dc5d8) (expression data, 0.9.11), [5b6c886](https://github.com/netZoo/netZooPy/commit/5b6c8868612388607bcbd7a2ba70fae52c383d58) (motif prior, 0.9.12) and [c9aee92](https://github.com/netZoo/netZooPy/commit/c9aee926f0918dae4c3c034df954b0cab2c16b11) (PPI network, 0.9.15).
+{{% /expand %}}
+
+{{% expand "2022: PUMA miRNA bug fixed in netZooPy 0.9.4" %}}
+At each iteration, PUMA resets the miRNA rows and columns of its cooperativity network to their initial values but keeps the updated diagonal. In netZooPy 0.9.3 and earlier, PUMA saved the diagonal as a NumPy view instead of a copy, so the miRNA diagonal was reset as well. On the netZooPy test data, the fix changed the edges of the two regulators treated as miRNAs by up to 7.9, and all other edges by less than 0.02.
+netZooPy 0.9.4 (May 2022) [fixed this](https://github.com/netZoo/netZooPy/pull/240) for PUMA on the CPU (the default). On the GPU (`computing='gpu'`), PUMA still has this bug (netZooPy 0.11.0).
+PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip install netZooPy` installed the affected 0.8.1 until then.
+
+Commit: netZooPy [38580cd](https://github.com/netZoo/netZooPy/commit/38580cda7e9896445a46e3671f43aa60e511acb1).
 {{% /expand %}}
 
 {{% expand "2022: LIONESS bug fixed in netZooPy 0.8.2" %}}
@@ -73,6 +101,13 @@ PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip i
 The [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html) lists this fix under 0.9.0, which has the same PANDA, PUMA and LIONESS code as 0.8.2.
 
 Commit: netZooPy [81ee8c3](https://github.com/netZoo/netZooPy/commit/81ee8c3d67207bdedb75837235aab05b71a0cb49).
+{{% /expand %}}
+
+{{% expand "2020: OTTER updated to its published version (netZooPy 0.8, netZooM 0.5.2, netZooR 0.9.1)" %}}
+In December 2020, OTTER was updated in netZooPy, netZooM and netZooR to the version published at [AAAI 2021](https://doi.org/10.1609/aaai.v35i11.17230). The update changed how OTTER initializes and scales its inputs, and its defaults (lambda from 0.0035 to 0.035, and 60 iterations instead of 32). On the netZooPy test data, the Spearman correlation between edge weights before and after the update is below 0.2, whether both versions use the same settings or their own defaults. OTTER networks computed with netZooPy < 0.8, netZooM < 0.5.2 or netZooR < 0.9.1 are therefore not comparable with those of later versions.
+An earlier update in June 2020 (netZooPy 0.7.1, netZooM 0.5.1) changed the scale of the edge weights but hardly their ranking (Spearman correlation 0.999).
+
+Commits: netZooPy [e7af153](https://github.com/netZoo/netZooPy/commit/e7af153bcb6e2c943e20830f32373cb421b71d16), netZooM [258bc01](https://github.com/netZoo/netZooM/commit/258bc01f43876fc1dc5f9ab4a98822ad3e150d25) and netZooR [ca9fe5c](https://github.com/netZoo/netZooR/commit/ca9fe5c11b7ba83f987a8a5d0fe0c8b4a4fb3419).
 {{% /expand %}}
 
 {{% expand "2020: CONDOR community assignments changed with python-igraph (netZooPy 0.7.2)" %}}
@@ -107,9 +142,18 @@ C &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - [build status](https://github.com/netZoo/
 netZoo{R,Py,M,C} is a community maintained package licensed under [GPL-3.0](https://www.gnu.org/licenses/gpl-3.0.en.html).
 {{% /notice %}}
 
-### Labs
+### Collaborating groups
 
-![labs](https://github.com/netZoo/netZoo.github.io/blob/master/docs/images/labs-01.png?raw=true "Labs")
+{{< rawhtml >}}
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:1.25rem 1.5rem;margin:1.5rem 0 2.5rem;">
+<a href="https://hsph.harvard.edu/" title="Harvard T.H. Chan School of Public Health"><img src="/images/groups/harvard-chan.png" alt="Harvard T.H. Chan School of Public Health" class="inline" style="height:62px;width:auto;"></a>
+<a href="https://mcb.arizona.edu/" title="Molecular and Cellular Biology, University of Arizona"><img src="/images/groups/arizona-mcb.png" alt="Molecular and Cellular Biology, University of Arizona" class="inline" style="height:38px;width:auto;"></a>
+<a href="https://www.med.uio.no/ncmbm/english/" title="Centre for Molecular Medicine Norway (NCMM), University of Oslo"><img src="/images/groups/ncmm.png" alt="Centre for Molecular Medicine Norway (NCMM)" class="inline" style="height:50px;width:auto;"></a>
+<a href="https://www.brighamandwomens.org/" title="Brigham and Women's Hospital"><img src="/images/groups/brigham.png" alt="Brigham and Women's Hospital" class="inline" style="height:42px;width:auto;"></a>
+<a href="https://www.uchicago.edu/" title="The University of Chicago"><img src="/images/groups/uchicago.svg" alt="The University of Chicago" class="inline" style="height:39px;width:auto;"></a>
+<a href="https://www.bcm.edu/" title="Baylor College of Medicine"><img src="/images/groups/baylor.png" alt="Baylor College of Medicine" class="inline" style="height:54px;width:auto;"></a>
+</div>
+{{< /rawhtml >}}
 
 {{< rawhtml >}}
 <!-- Place this tag in your head or just before your close body tag. -->
