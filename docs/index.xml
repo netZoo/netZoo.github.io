@@ -68,7 +68,9 @@ netZooC:
       <pubDate>Tue, 02 Jul 2019 08:50:52 -0400</pubDate>
       
       <guid>https://netZoo.github.io/papers/papers/</guid>
-      <description>Publications Each section gives the paper that introduced a netZoo resource or method, followed by the publications that cite it. Citing publications come from OpenAlex, an open index of scholarly works, retrieved on 18 December 2026, together with entries from the previous version of this list that OpenAlex does not link. OpenAlex misses some citations, so the lists may be incomplete; each list ends with a link to its current version on OpenAlex.</description>
+      <description>Publications Each section gives the paper that introduced a netZoo method, followed by the publications that cite it, retrieved from OpenAlex on 18 December 2026.
+ALPACA Detecting phenotype-driven transitions in regulatory network structure. Megha Padi, John Quackenbush. npj Systems Biology and Applications (2018).
+  Publications citing ALPACA (43)     FERRET: Framework to Evaluate Robustness in Regulatory Networks Using Heterogeneous Cell Types. Tara Eicher, John F Quackenbush. bioRxiv (2026).</description>
     </item>
     
     <item>
