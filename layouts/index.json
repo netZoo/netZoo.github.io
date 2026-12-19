@@ -1,0 +1,16 @@
+{{- /* Search index for the theme's lunr search, loaded on every page.
+       Same as themes/hugo-theme-learn/layouts/index.json, except that a page with
+       noSearchContent: true in its front matter (Hugo lowercases the key) contributes only its summary, so long
+       pages (the Publications list) do not inflate the index. */ -}}
+[{{ range $index, $page := .Site.Pages }}
+{{- if ne $page.Type "json" -}}
+{{- if and $index (gt $index 0) -}},{{- end }}
+{
+	"uri": "{{ $page.Permalink }}",
+	"title": "{{ htmlEscape $page.Title}}",
+	"tags": [{{ range $tindex, $tag := $page.Params.tags }}{{ if $tindex }}, {{ end }}"{{ $tag| htmlEscape }}"{{ end }}],
+	"description": "{{ htmlEscape .Description}}",
+	"content": {{ if $page.Params.nosearchcontent }}{{ $page.Summary | plainify | jsonify }}{{ else }}{{ $page.Plain | jsonify }}{{ end }}
+}
+{{- end -}}
+{{- end -}}]
