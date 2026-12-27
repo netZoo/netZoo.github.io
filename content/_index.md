@@ -94,11 +94,13 @@ PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip i
 Commit: netZooPy [38580cd](https://github.com/netZoo/netZooPy/commit/38580cda7e9896445a46e3671f43aa60e511acb1).
 {{% /expand %}}
 
-{{% expand "2022: LIONESS bug fixed in netZooPy 0.8.2" %}}
+{{% expand "2022: LIONESS bug fixed in netZooPy 0.8.2 (affected 3 netbooks: colon cancer and obesity, PDAC, and maize)" %}}
 In netZooPy 0.8.1 and earlier, PANDA and PUMA updated their motif prior in place when they ran on the CPU (the default). As a result, LIONESS started each single-sample network from the final PANDA or PUMA network instead of the motif prior.
 netZooPy 0.8.2 (February 2022) [fixed this](https://github.com/netZoo/netZooPy/pull/218), and netZooPy LIONESS results are now consistent with netZooR. If you computed LIONESS networks with netZooPy 0.8.1 or earlier, we recommend recomputing them.
 PyPI has no netZooPy release between 0.8.1 and 0.10.8 (November 2024), so `pip install netZooPy` installed the affected 0.8.1 until then; `pip show netZooPy` shows which version you have.
 The [netZooPy changelog](https://netzoopy.readthedocs.io/en/latest/changelog.html) lists this fix under 0.9.0, which has the same PANDA, PUMA and LIONESS code as 0.8.2.
+
+Three netbooks used LIONESS networks made with the affected code: [colon cancer and obesity](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/netZooR_tutorial_coloncancer.ipynb), [pancreatic cancer (PDAC)](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/lioness_tcga_targeting_netbook.ipynb) and [maize](https://github.com/netZoo/netbooks/blob/main/netbooks/netZooR/maize_genome.ipynb). Their networks were recomputed in December 2026. The PDAC and maize netbooks reproduce published analyses, and a reproducibility statement in each says that its results have changed.
 
 Commit: netZooPy [81ee8c3](https://github.com/netZoo/netZooPy/commit/81ee8c3d67207bdedb75837235aab05b71a0cb49).
 {{% /expand %}}
